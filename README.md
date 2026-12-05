@@ -8,7 +8,7 @@ We investigate and fix games that run too fast, exit intro screens early, misrea
 
 | Game | Patch | Scope | Status |
 | --- | --- | --- | --- |
-| **Striker (1992)** | [v0.4 experimental](patches/striker-1992/v0.4/README.md) | PAL-frame-paced gameplay and title intro timeout; title fire-button guard | **Experimental** — assembled and statically checked; live Pi3 testing outstanding |
+| **Striker (1992)** | [v0.4 experimental](patches/striker-1992/v0.4/README.md) | PAL-frame-paced gameplay and title intro timeout; title fire-button guard | **Experimental** — Pi4 test underway; Pi3/Pi5 unverified |
 
 ### Striker background
 Striker's original bootloader uses a **10,000,000-iteration CPU countdown** to limit the title screen; on fast EMU68 JIT machines the intro can disappear in around a second, stopping its music. The embedded `striker3` tracker is approximately **49.92 seconds** long when decoded on a desktop. An earlier gameplay-loop patch fixed play speed but not this separate intro timer. v0.4 replaces the opening CPU countdown with a PAL raster/frame timer while retaining the gameplay patch.

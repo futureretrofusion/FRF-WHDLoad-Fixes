@@ -1,6 +1,6 @@
 # Striker (1992): experimental FRF timing fix v0.4
 
-**Status: experimental, built and statically verified — no on-device Pi3 verification yet.**
+**Status: experimental, built and statically verified. User testing on Pi4 Bare Metal is in progress; Pi3 and Pi5 have not yet been hardware-tested with v0.4.**
 
 ## Background and diagnosis
 
