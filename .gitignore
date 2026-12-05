@@ -1,0 +1,27 @@
+# Locally built or third-party copyrighted Amiga binaries and files
+*.slave
+*.adf
+*.adz
+*.dms
+*.hdf
+*.hda
+*.img
+*.lha
+*.lzx
+*.mod
+*.MOD
+*.iff
+*.info
+code_part*.bin
+original_code_patched.bin
+*.zip
+*.rom
+*.key
+
+# Build/test products and local datasets
+build/
+artifacts/
+original/
+__pycache__/
+*.pyc
+.DS_Store

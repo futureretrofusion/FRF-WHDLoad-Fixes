@@ -1,0 +1,21 @@
+name: Request a compatibility fix
+description: Suggest a WHDLoad game or issue for future reverse engineering
+title: "[Request] Game title"
+labels: ["enhancement"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game and slave name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What breaks, and on which machine?
+    validations:
+      required: true
+  - type: textarea
+    id: comparisons
+    attributes:
+      label: Workarounds tried or reference A500 behaviour

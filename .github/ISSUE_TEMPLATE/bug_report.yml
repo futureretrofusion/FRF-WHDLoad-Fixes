@@ -1,0 +1,40 @@
+name: WHDLoad compatibility bug
+description: Report a reproducible game-speed, title/audio, input or loader issue
+title: "[Game] Short description"
+labels: ["bug"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game and edition
+      placeholder: "Striker (1992), ECS"
+    validations:
+      required: true
+  - type: input
+    id: slave
+    attributes:
+      label: Original/FRF slave version
+      placeholder: "Galahad v1.0 / FRF test v0.4"
+  - type: textarea
+    id: setup
+    attributes:
+      label: Hardware and software
+      description: "Pi3/Pi4/Pi5/A500; CPU MHz; EMU68; PAL/NTSC; WHDLoad and wrapper versions"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps and observed vs expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: WHDLoad ToolTypes and wrapper database settings
+      description: "Exclude passwords and personal information"
+  - type: textarea
+    id: checks
+    attributes:
+      label: Test results, logs, checksums and rollback
+      description: "Attach screenshots or test logs but not copyrighted game images, MODs or original slave binaries"
