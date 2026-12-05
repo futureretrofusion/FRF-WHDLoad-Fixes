@@ -13,6 +13,10 @@ We investigate and fix games that run too fast, exit intro screens early, misrea
 ### Striker background
 Striker's original bootloader uses a **10,000,000-iteration CPU countdown** to limit the title screen; on fast EMU68 JIT machines the intro can disappear in around a second, stopping its music. The embedded `striker3` tracker is approximately **49.92 seconds** long when decoded on a desktop. An earlier gameplay-loop patch fixed play speed but not this separate intro timer. v0.4 replaces the opening CPU countdown with a PAL raster/frame timer while retaining the gameplay patch.
 
+## Download the ready-to-use experimental slave
+
+[**Striker v0.4 ready-to-use slave ZIP**](https://github.com/futureretrofusion/FRF-WHDLoad-Fixes/releases/download/striker-v0.4-experimental/Striker_FRF_v0.4_READY_TO_USE_SLAVE.zip) — contains the assembled 68000 `Striker.slave` and install instructions. Unzip the slave over a **backup test copy** of the installed Striker WHDLoad game; no compilation is required. Only the slave is included, not commercial game data. Original slave: Galahad/FAiRLiGHT; compatibility patch: FRF. **Pi4 testing ongoing, Pi3/Pi5 not yet verified.**
+
 ## Building the experimental Striker patch
 
 Only our assembly patch, original tooling and documentation are provided. **Bring your own legally obtained Striker WHDLoad installation** (including its unmodified `Striker.slave`, `AMIGA` and `AMIG1AB` files). The build script verifies their fingerprints and generates private local binary fragments needed by the assembler; it does **not** upload or commit any game files.

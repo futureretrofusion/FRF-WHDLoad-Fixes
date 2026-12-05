@@ -29,6 +29,10 @@ The boot-time patch replaces both original CPU countdown instructions with a PAL
 
 These are **unverified targets**, not claimed measured timing.
 
+## Ready-to-use binary slave
+
+Download [**Striker_FRF_v0.4_READY_TO_USE_SLAVE.zip**](https://github.com/futureretrofusion/FRF-WHDLoad-Fixes/releases/download/striker-v0.4-experimental/Striker_FRF_v0.4_READY_TO_USE_SLAVE.zip). The ZIP contains only the experimental 1,232-byte `Striker.slave` plus installation instructions and a SHA-256 checksum; original game files are not included. Make a test copy of your Striker game folder and replace the slave in that copy. The binary is a modified derivative of the Galahad/FAiRLiGHT slave; original author credited.
+
 ## Build
 
 From repository root, with a legally obtained **matching** original installation and VASM:
